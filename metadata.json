@@ -1,0 +1,7 @@
+{
+  "name": "Memory Box - Gửi chị Hai",
+  "description": "Một hộp quà ký ức đặc biệt dành riêng cho chị Hai từ Việt Nam gửi sang Nhật Bản, chứa đựng những lát cắt cuộc đời và lời chúc ấm áp.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
